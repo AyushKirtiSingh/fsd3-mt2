@@ -7,6 +7,14 @@ Full Stack Development – MT2 Practical Examination Project built with the MERN
 
 ---
 
+## Live Deployment
+
+- **Frontend:** https://fsd3-mt2-frontend-t6c1.onrender.com
+- **Backend API:** https://fsd3-mt2-saym.onrender.com (API base: `https://fsd3-mt2-saym.onrender.com/api`)
+- **Health Check:** https://fsd3-mt2-saym.onrender.com/api/health
+
+---
+
 ## Features
 
 ### 1. Event Management
